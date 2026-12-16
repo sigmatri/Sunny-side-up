@@ -36,6 +36,7 @@
         <!-- Custom Quick Settings Tile for Samsung Control Panel / Android Quick Settings -->
         <service
             android:name=".rotation.Flip180TileService"
+            android:enabled="true"
             android:exported="true"
             android:icon="@drawable/ic_tile_flip_180"
             android:label="@string/tile_label"

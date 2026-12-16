@@ -13,7 +13,6 @@ import kotlinx.coroutines.flow.stateIn
 data class Flip180UiState(
     val hasOverlayPermission: Boolean = false,
     val isFlipped: Boolean = false,
-    val tileFeedbackMessage: String? = null,
 )
 
 class Flip180ViewModel(application: Application) : AndroidViewModel(application) {
@@ -21,17 +20,14 @@ class Flip180ViewModel(application: Application) : AndroidViewModel(application)
     private val _hasPermission = MutableStateFlow(
         RotationController.hasOverlayPermission(application),
     )
-    private val _tileFeedback = MutableStateFlow<String?>(null)
 
     val uiState: StateFlow<Flip180UiState> = combine(
         _hasPermission,
         RotationController.isFlipped,
-        _tileFeedback,
-    ) { hasPermission, isFlipped, feedback ->
+    ) { hasPermission, isFlipped ->
         Flip180UiState(
             hasOverlayPermission = hasPermission,
             isFlipped = isFlipped,
-            tileFeedbackMessage = feedback,
         )
     }.stateIn(
         scope = viewModelScope,
@@ -64,13 +60,5 @@ class Flip180ViewModel(application: Application) : AndroidViewModel(application)
             return false
         }
         return RotationController.toggle(context)
-    }
-
-    fun onTileAddFeedback(message: String) {
-        _tileFeedback.value = message
-    }
-
-    fun dismissFeedback() {
-        _tileFeedback.value = null
     }
 }
