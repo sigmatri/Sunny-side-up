@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">Flip 180</string>
+    <string name="app_subtitle">Kontrol rotasi 180° untuk Control Panel</string>
+
+    <!-- Quick Settings Tile -->
+    <string name="tile_label">Putar 180°</string>
+    <string name="tile_subtitle_active">Aktif</string>
+    <string name="tile_subtitle_inactive">Normal</string>
+    <string name="tile_content_description">Tombol kontrol cepat untuk memutar layar 180 derajat</string>
+
+    <!-- Foreground Service Notification -->
+    <string name="notification_channel_name">Rotasi 180°</string>
+    <string name="notification_channel_desc">Menjaga orientasi layar terbalik 180° tetap aktif saat menggunakan aplikasi lain</string>
+    <string name="notification_title">Layar Terbalik 180°</string>
+    <string name="notification_text">Ketuk untuk mengembalikan ke posisi normal</string>
+    <string name="notification_action_reset">Kembalikan Normal</string>
+
+    <!-- Main Screen Status -->
+    <string name="status_normal_badge">NORMAL · 0°</string>
+    <string name="status_flipped_badge">TERBALIK · 180°</string>
+    <string name="dial_hint_ready_normal">Ketuk untuk memutar layar 180°</string>
+    <string name="dial_hint_ready_flipped">Ketuk untuk kembali ke posisi normal</string>
+    <string name="dial_hint_need_permission">Aktifkan izin overlay dulu di bawah</string>
+    <string name="dial_content_desc_normal">Putar layar 180 derajat</string>
+    <string name="dial_content_desc_flipped">Kembalikan orientasi layar ke normal</string>
+
+    <!-- Step 1: Overlay Permission -->
+    <string name="step_permission_title">Izin Tampil di Atas Aplikasi</string>
+    <string name="step_permission_desc">Satu-satunya izin yang dibutuhkan agar layar bisa diputar 180° di semua aplikasi.</string>
+    <string name="step_permission_button_grant">Berikan Izin</string>
+    <string name="step_permission_button_manage">Kelola</string>
+    <string name="badge_granted">Aktif</string>
+    <string name="badge_required">Perlu Izin</string>
+
+    <!-- Step 2: Add Quick Settings Tile -->
+    <string name="step_tile_title">Tambah ke Control Panel</string>
+    <string name="step_tile_desc">Pasang tombol Putar 180° di Quick Panel Samsung agar bisa diakses dengan geser layar dari atas.</string>
+    <string name="step_tile_button_add">Tambah Otomatis</string>
+    <string name="step_tile_manual_hint">Cara manual di Samsung One UI: geser turun 2× → ikon Pensil → Edit → seret "Putar 180°" ke panel aktif.</string>
+
+    <!-- Tile Request Feedback -->
+    <string name="tile_result_added">Tombol "Putar 180°" berhasil ditambahkan ke Control Panel.</string>
+    <string name="tile_result_already_added">Tombol "Putar 180°" sudah ada di Control Panel Anda.</string>
+    <string name="tile_result_not_added">Penambahan dibatalkan. Anda bisa menambahkannya manual lewat menu Edit di Control Panel.</string>
+    <string name="tile_result_error">Gunakan menu Edit (ikon Pensil) di Control Panel untuk menyeret tombol "Putar 180°".</string>
+
+    <!-- Footer -->
+    <string name="footer_privacy_note">Ringan · Tanpa Internet · Siap Pakai</string>
+    <string name="action_reset_normal">Kembalikan Normal</string>
+    <string name="action_flip_now">Putar 180°</string>
+</resources>

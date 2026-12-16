@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Top curved arrow rotating clockwise -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12,3C7.95,3 4.53,5.67 3.39,9.35L5.32,9.91C6.2,7.06 8.86,5 12,5C14.76,5 17.15,6.6 18.3,8.93L16,8.93L16,11L21.5,11L21.5,5.5L19.5,5.5L19.5,7.14C17.85,4.64 15.11,3 12,3Z" />
+    <!-- Bottom curved arrow rotating clockwise (180 degrees) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M18.68,14.09C17.8,16.94 15.14,19 12,19C9.24,19 6.85,17.4 5.7,15.07L8,15.07L8,13L2.5,13L2.5,18.5L4.5,18.5L4.5,16.86C6.15,19.36 8.89,21 12,21C16.05,21 19.47,18.33 20.61,14.65L18.68,14.09Z" />
+    <!-- Center upright phone glyph -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M10.2,8C9.54,8 9,8.54 9,9.2V14.8C9,15.46 9.54,16 10.2,16H13.8C14.46,16 15,15.46 15,14.8V9.2C15,8.54 14.46,8 13.8,8H10.2ZM10.5,9.5H13.5V14.5H10.5V9.5Z" />
+</vector>
