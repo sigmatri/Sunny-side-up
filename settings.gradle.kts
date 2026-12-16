@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "Flip 180"
+rootProject.name = "Sunny Side Up"
 
 include(":app")

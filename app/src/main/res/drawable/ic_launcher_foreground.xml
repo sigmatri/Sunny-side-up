@@ -3,6 +3,6 @@
     <item
         android:width="66dp"
         android:height="66dp"
-        android:drawable="@drawable/flip_icon_fg_1797436771226"
+        android:drawable="@drawable/egg_pixel_icon_fg_1797438166555"
         android:gravity="center" />
 </layer-list>

@@ -1,6 +1,6 @@
 {
-  "name": "Flip 180",
-  "description": "Kontrol cepat (Quick Settings) ringan untuk memutar layar 180 derajat secara instan.",
+  "name": "Sunny Side Up",
+  "description": "Kontrol cepat (Quick Settings) bertema telor ceplok pixel untuk memutar layar 180 derajat secara instan.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
